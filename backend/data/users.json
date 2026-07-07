@@ -1,0 +1,226 @@
+[
+  {
+    "id": 1,
+    "fullName": "Test User",
+    "email": "test@example.com",
+    "role": "citizen",
+    "phone": "1234567890"
+  },
+  {
+    "id": 2,
+    "fullName": "Admin User",
+    "email": "admin@civiccrm.gov",
+    "role": "admin",
+    "phone": "1111111111",
+    "password": "$2a$10$Sh06K/zfmgOYap6OOD65UuVkmpuuIZF/KUa1S5i0bjanRl1oPdf.O"
+  },
+  {
+    "id": 3,
+    "fullName": "Officer User",
+    "email": "officer@civiccrm.gov",
+    "role": "officer",
+    "phone": "2222222222",
+    "password": "$2a$10$Sh06K/zfmgOYap6OOD65UuVkmpuuIZF/KUa1S5i0bjanRl1oPdf.O",
+    "departmentId": 1
+  },
+  {
+    "id": 4,
+    "fullName": "Test Persistent",
+    "email": "persistent@test.com",
+    "phone": "9999999999",
+    "password": "$2a$10$Sh06K/zfmgOYap6OOD65UuVkmpuuIZF/KUa1S5i0bjanRl1oPdf.O",
+    "role": "citizen",
+    "createdAt": "2026-03-07T02:34:13.329Z"
+  },
+  {
+    "id": 5,
+    "fullName": "abhnish",
+    "email": "abhnish.1122@gmail.com",
+    "phone": "1234567891",
+    "password": "$2a$10$D2J1kxVdQH9JHG.Hh7L3d.2C04MuWFXg95pLiL2dLZkdcogzFRdzy",
+    "role": "citizen",
+    "createdAt": "2026-03-07T02:36:47.086Z"
+  },
+  {
+    "id": 6,
+    "fullName": "milan",
+    "email": "milan@test.com",
+    "phone": "1234891392",
+    "password": "$2a$10$CLxrKLQYUS6pcb1xju88Y.GjMHw3wTQuskS8xnqn6055vEfgD1b5i",
+    "role": "officer",
+    "createdAt": "2026-03-07T02:38:06.955Z",
+    "departmentId": 2
+  },
+  {
+    "id": 7,
+    "fullName": "chinmay",
+    "email": "chinmay@test.com",
+    "phone": "090897563",
+    "password": "$2a$10$D8xg4i57PUwn1obAOsKJte3XSttmMO.CR3GKdEA.U8WQjRosoxmhy",
+    "role": "admin",
+    "createdAt": "2026-03-07T02:40:22.972Z"
+  },
+  {
+    "id": 8,
+    "fullName": "test",
+    "email": "test@com",
+    "phone": "12432123432",
+    "password": "$2a$10$EGpFnsqZodWiK.EtmYDKoetS4wY3ORrHCIAQ9Sa1nsU3CIuGrKZym",
+    "role": "admin",
+    "createdAt": "2026-03-07T03:23:11.193Z"
+  },
+  {
+    "id": 9,
+    "fullName": "Test Admin",
+    "email": "testadmin@civiccrm.gov",
+    "phone": "9999999999",
+    "password": "admin123",
+    "role": "admin",
+    "createdAt": "2026-03-07T03:30:00.000Z"
+  },
+  {
+    "id": 10,
+    "fullName": "Test",
+    "email": "test1@test.com",
+    "phone": "123",
+    "password": "$2a$10$qYa9k2iwUYG7Rl2POBlta.ypU53B.ttZa3RBNlu8WnjUBte6Y/NyG",
+    "role": "citizen",
+    "createdAt": "2026-03-07T07:27:15.659Z"
+  },
+  {
+    "id": 11,
+    "fullName": "citi",
+    "email": "citi@gmail.com",
+    "phone": "7272727272",
+    "password": "$2a$10$J9L4gYIvcHVDwOi0Tdj.UOlkvHvzjdMNxOOZNwPUKVhfmfb3IaA7O",
+    "role": "citizen",
+    "createdAt": "2026-03-07T07:30:35.863Z"
+  },
+  {
+    "id": 12,
+    "fullName": "offi",
+    "email": "offi@gmail.com",
+    "phone": "7232732267",
+    "password": "$2a$10$V1Nz2Zgjc3mj/qLvrhQNKOe./pBUll5vR40D/XgqpzpEZ7lZ7SreO",
+    "role": "officer",
+    "createdAt": "2026-03-07T07:32:24.634Z",
+    "departmentId": 3
+  },
+  {
+    "id": 13,
+    "fullName": "adm",
+    "email": "adm@gmail.com",
+    "phone": "2783920383",
+    "password": "$2a$10$I68rLowh7ZlC6xYhPrjqT.pQ.ZIUE3C5oHOKXgbbN9MI1loRfhvoO",
+    "role": "admin",
+    "createdAt": "2026-03-07T07:33:22.084Z"
+  },
+  {
+    "id": 14,
+    "fullName": "Test Citizen",
+    "email": "citizen@test.com",
+    "phone": "+1234567890",
+    "password": "$2a$10$1PBTu2VL8XAzAKSK2p6xyeL0pcB.HRu2Xsc2DPbvX.9YBxenUZahG",
+    "role": "citizen",
+    "createdAt": "2026-03-07T09:23:24.119Z"
+  },
+  {
+    "id": 15,
+    "fullName": "Test Admin",
+    "email": "admin@test.com",
+    "phone": "+1234567891",
+    "password": "$2a$10$mXMdjumccj4qkgsUCAAzd.tR2w8tw2VdFjaW57TH3JC9xPevG/dta",
+    "role": "admin",
+    "createdAt": "2026-03-07T09:23:24.186Z"
+  },
+  {
+    "id": 16,
+    "fullName": "Test Officer",
+    "email": "officer@test.com",
+    "phone": "+1234567892",
+    "password": "$2a$10$wIEcy8plVPhbbpy6sQymu.ZGEPm4sfdVDbsv7yPlco6viiSPS4g0y",
+    "role": "officer",
+    "createdAt": "2026-03-07T09:23:24.254Z",
+    "departmentId": 1
+  },
+  {
+    "id": 17,
+    "fullName": "Officer Roads 2",
+    "email": "officer.2.2@civiccrm.gov",
+    "role": "officer",
+    "phone": "900669586",
+    "password": "$2a$10$Sh06K/zfmgOYap6OOD65UuVkmpuuIZF/KUa1S5i0bjanRl1oPdf.O",
+    "departmentId": 2,
+    "createdAt": "2026-03-07T11:04:30.060Z"
+  },
+  {
+    "id": 18,
+    "fullName": "Officer Sanitation 2",
+    "email": "officer.3.2@civiccrm.gov",
+    "role": "officer",
+    "phone": "900234048",
+    "password": "$2a$10$Sh06K/zfmgOYap6OOD65UuVkmpuuIZF/KUa1S5i0bjanRl1oPdf.O",
+    "departmentId": 3,
+    "createdAt": "2026-03-07T11:04:30.061Z"
+  },
+  {
+    "id": 19,
+    "fullName": "Officer Electricity 1",
+    "email": "officer.4.1@civiccrm.gov",
+    "role": "officer",
+    "phone": "900068371",
+    "password": "$2a$10$Sh06K/zfmgOYap6OOD65UuVkmpuuIZF/KUa1S5i0bjanRl1oPdf.O",
+    "departmentId": 4,
+    "createdAt": "2026-03-07T11:04:30.061Z"
+  },
+  {
+    "id": 20,
+    "fullName": "Officer Electricity 2",
+    "email": "officer.4.2@civiccrm.gov",
+    "role": "officer",
+    "phone": "900793700",
+    "password": "$2a$10$Sh06K/zfmgOYap6OOD65UuVkmpuuIZF/KUa1S5i0bjanRl1oPdf.O",
+    "departmentId": 4,
+    "createdAt": "2026-03-07T11:04:30.061Z"
+  },
+  {
+    "id": 21,
+    "fullName": "Officer Lighting 1",
+    "email": "officer.5.1@civiccrm.gov",
+    "role": "officer",
+    "phone": "900727797",
+    "password": "$2a$10$Sh06K/zfmgOYap6OOD65UuVkmpuuIZF/KUa1S5i0bjanRl1oPdf.O",
+    "departmentId": 5,
+    "createdAt": "2026-03-07T11:04:30.061Z"
+  },
+  {
+    "id": 22,
+    "fullName": "Officer Lighting 2",
+    "email": "officer.5.2@civiccrm.gov",
+    "role": "officer",
+    "phone": "900582496",
+    "password": "$2a$10$Sh06K/zfmgOYap6OOD65UuVkmpuuIZF/KUa1S5i0bjanRl1oPdf.O",
+    "departmentId": 5,
+    "createdAt": "2026-03-07T11:04:30.061Z"
+  },
+  {
+    "id": 23,
+    "fullName": "Officer Drainage 1",
+    "email": "officer.6.1@civiccrm.gov",
+    "role": "officer",
+    "phone": "900755990",
+    "password": "$2a$10$Sh06K/zfmgOYap6OOD65UuVkmpuuIZF/KUa1S5i0bjanRl1oPdf.O",
+    "departmentId": 6,
+    "createdAt": "2026-03-07T11:04:30.061Z"
+  },
+  {
+    "id": 24,
+    "fullName": "Officer Drainage 2",
+    "email": "officer.6.2@civiccrm.gov",
+    "role": "officer",
+    "phone": "900744547",
+    "password": "$2a$10$Sh06K/zfmgOYap6OOD65UuVkmpuuIZF/KUa1S5i0bjanRl1oPdf.O",
+    "departmentId": 6,
+    "createdAt": "2026-03-07T11:04:30.061Z"
+  }
+]
